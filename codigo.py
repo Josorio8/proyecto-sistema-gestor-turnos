@@ -1,4 +1,4 @@
-nombre  = "Rafa"
+nombre  = "Lucas brandon"
 apellido = "Osorio"
 
 saludo= "Hola " + nombre + " "+ apellido+ " ¿Cómo estás?"
